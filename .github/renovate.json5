@@ -1,27 +1,3 @@
 {
-  "extends": [
-    "config:best-practices",
-    "github>aquaproj/aqua-renovate-config#2.7.5"
-  ],
-  "schedule": [
-    "after 9am on the first day of the month"
-  ],
-  "assigneesFromCodeOwners": true,
-  "dependencyDashboardAutoclose": true,
-  "addLabels": [
-    "auto-upgrade"
-  ],
-  "minimumReleaseAge": "1 month",
-  "enabledManagers": [
-    "github-actions"
-  ],
-  "packageRules": [
-    {
-      "matchManagers": ["github-actions"],
-      "matchUpdateTypes": ["minor", "patch"],
-      "automerge": true,
-      "groupName": "GitHub Actions",
-      "groupSlug": "github-actions"
-    }
-  ]
+  extends: ['github>masterpointio/renovate-config'],
 }
